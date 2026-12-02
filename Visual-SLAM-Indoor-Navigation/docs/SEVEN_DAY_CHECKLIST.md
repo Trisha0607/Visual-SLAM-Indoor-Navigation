@@ -1,0 +1,7 @@
+- [ ] Day 1: environment, dataset, timestamp association, RGB/depth preview
+- [ ] Day 2: ORB keypoints, descriptor matching, match visualization
+- [ ] Day 3: RGB-D correspondences, PnP-RANSAC, trajectory
+- [ ] Day 4: depth back-projection and point-cloud integration
+- [ ] Day 5: occupancy-grid policy and A* tests
+- [ ] Day 6: backend integration and Streamlit dashboard
+- [ ] Day 7: evaluation, fixes, screenshots, README and demo

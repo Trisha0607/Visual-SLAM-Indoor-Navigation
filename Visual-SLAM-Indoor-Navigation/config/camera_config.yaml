@@ -1,0 +1,18 @@
+# Fill from documentation for the exact downloaded sequence.
+camera:
+  fx: null
+  fy: null
+  cx: null
+  cy: null
+  width: null
+  height: null
+depth:
+  scale: null
+  min_meters: 0.1
+  max_meters: 5.0
+processing:
+  max_features: 1500
+  orb_ratio_test: 0.75
+  max_timestamp_difference: 0.02
+mapping:
+  voxel_size_meters: 0.02
