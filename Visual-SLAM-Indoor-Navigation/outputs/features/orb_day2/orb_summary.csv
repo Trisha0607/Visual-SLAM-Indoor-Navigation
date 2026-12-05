@@ -1,0 +1,7 @@
+metric,value
+total_rgb_frames_processed,2488
+total_keypoints_detected,3664560
+average_keypoints_per_frame,1472.8938906752412
+total_consecutive_frame_pairs,2487
+average_good_matches_per_pair,946.702854845195
+frames_with_insufficient_features,
